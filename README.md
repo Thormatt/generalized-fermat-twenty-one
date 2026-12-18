@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25216722.svg)](https://doi.org/10.5281/zenodo.25216722)
 
+Registered in the [Palomar registry](https://palomar-registry.org/) as [PALOMAR-2026-12-18-000140](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000140) (commit `db9ffb8`).
+
 Lean 4 / Mathlib proofs, with no `sorry` and no added axioms, that for each pair (p, q) below the equation
 
     a^p + b^p = c^q
